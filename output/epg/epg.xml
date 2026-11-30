@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261130030429 +0800">
+<tv date="20261130230703 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -10647,352 +10647,574 @@
 	<channel id="海南卫视">
 		<display-name lang="zh">海南卫视</display-name>
 	</channel>
-	<programme channel="海南卫视" start="20261130000500 +0800" stop="20261130001500 +0800">
-		<title lang="zh">点赞海南</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130001500 +0800" stop="20261130014200 +0800">
+	<programme channel="海南卫视" start="20261201001600 +0800" stop="20261201010000 +0800">
 		<title lang="zh">午夜剧场:武松</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130014200 +0800" stop="20261130022700 +0800">
+	<programme channel="海南卫视" start="20261201010000 +0800" stop="20261201014500 +0800">
 		<title lang="zh">午夜剧场:武松</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130022700 +0800" stop="20261130025700 +0800">
-		<title lang="zh">动画片剧场</title>
+	<programme channel="海南卫视" start="20261201014500 +0800" stop="20261201023000 +0800">
+		<title lang="zh">午夜剧场:武松</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130025700 +0800" stop="20261130034500 +0800">
-		<title lang="zh">纪录中国</title>
+	<programme channel="海南卫视" start="20261201023000 +0800" stop="20261201030500 +0800">
+		<title lang="zh">天天成长记3</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130034500 +0800" stop="20261130041500 +0800">
+	<programme channel="海南卫视" start="20261201030500 +0800" stop="20261201031000 +0800">
+		<title lang="zh">Bravo Hainan</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201031000 +0800" stop="20261201034200 +0800">
 		<title lang="zh">第1收藏</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130041500 +0800" stop="20261130044400 +0800">
-		<title lang="zh">卫视高尔夫</title>
+	<programme channel="海南卫视" start="20261201034200 +0800" stop="20261201043000 +0800">
+		<title lang="zh">纪录中国</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130044400 +0800" stop="20261130052700 +0800">
+	<programme channel="海南卫视" start="20261201043000 +0800" stop="20261201044500 +0800">
+		<title lang="zh">善行天下</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201044500 +0800" stop="20261201052700 +0800">
 		<title lang="zh">午夜剧场:武松</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130052700 +0800" stop="20261130062800 +0800">
+	<programme channel="海南卫视" start="20261201052700 +0800" stop="20261201062700 +0800">
 		<title lang="zh">火山口123</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130062800 +0800" stop="20261130070000 +0800">
+	<programme channel="海南卫视" start="20261201062700 +0800" stop="20261201070000 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130070000 +0800" stop="20261130070100 +0800">
+	<programme channel="海南卫视" start="20261201070000 +0800" stop="20261201070100 +0800">
 		<title lang="zh">中华人民共和国国歌</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130070100 +0800" stop="20261130073300 +0800">
+	<programme channel="海南卫视" start="20261201070100 +0800" stop="20261201073300 +0800">
 		<title lang="zh">海南新闻联播</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130073300 +0800" stop="20261130081100 +0800">
-		<title lang="zh">阳光剧场:飞哥大英雄(39)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130081100 +0800" stop="20261130084900 +0800">
-		<title lang="zh">阳光剧场:飞哥大英雄(40)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130084900 +0800" stop="20261130093700 +0800">
+	<programme channel="海南卫视" start="20261201073300 +0800" stop="20261201081100 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130093700 +0800" stop="20261130102500 +0800">
+	<programme channel="海南卫视" start="20261201081100 +0800" stop="20261201084900 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130102500 +0800" stop="20261130111300 +0800">
+	<programme channel="海南卫视" start="20261201084900 +0800" stop="20261201093700 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130111300 +0800" stop="20261130120100 +0800">
+	<programme channel="海南卫视" start="20261201093700 +0800" stop="20261201102500 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130120100 +0800" stop="20261130134700 +0800">
+	<programme channel="海南卫视" start="20261201102500 +0800" stop="20261201111300 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130134700 +0800" stop="20261130143500 +0800">
+	<programme channel="海南卫视" start="20261201111300 +0800" stop="20261201120100 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130143500 +0800" stop="20261130152300 +0800">
+	<programme channel="海南卫视" start="20261201120100 +0800" stop="20261201124900 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130152300 +0800" stop="20261130161100 +0800">
+	<programme channel="海南卫视" start="20261201124900 +0800" stop="20261201133700 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130161100 +0800" stop="20261130170900 +0800">
+	<programme channel="海南卫视" start="20261201133700 +0800" stop="20261201142500 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130170900 +0800" stop="20261130180700 +0800">
+	<programme channel="海南卫视" start="20261201142500 +0800" stop="20261201151300 +0800">
 		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130180700 +0800" stop="20261130181500 +0800">
-		<title lang="zh">天气预报</title>
+	<programme channel="海南卫视" start="20261201151300 +0800" stop="20261201160100 +0800">
+		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130181500 +0800" stop="20261130183000 +0800">
-		<title lang="zh">风华正茂</title>
+	<programme channel="海南卫视" start="20261201160100 +0800" stop="20261201164900 +0800">
+		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130183000 +0800" stop="20261130185500 +0800">
-		<title lang="zh">海南新闻联播</title>
+	<programme channel="海南卫视" start="20261201164900 +0800" stop="20261201174700 +0800">
+		<title lang="zh">阳光剧场:飞哥大英雄</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130185500 +0800" stop="20261130190000 +0800">
-		<title lang="zh">海南天气预报</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130190000 +0800" stop="20261130193000 +0800">
-		<title lang="zh">新闻联播</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130193000 +0800" stop="20261130195500 +0800">
-		<title lang="zh">大使家宴</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130195500 +0800" stop="20261130200200 +0800">
-		<title lang="zh">点赞海南</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130200200 +0800" stop="20261130203300 +0800">
-		<title lang="zh">行者</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130203300 +0800" stop="20261130211800 +0800">
-		<title lang="zh">金椰剧场:烟火人家(31)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130211800 +0800" stop="20261130220000 +0800">
-		<title lang="zh">金椰剧场:烟火人家(32)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130220000 +0800" stop="20261130230100 +0800">
-		<title lang="zh">乡村振兴追梦人</title>
-	</programme>
-	<programme channel="海南卫视" start="20261130230100 +0800" stop="20261130232500 +0800">
+	<programme channel="海南卫视" start="20261201174700 +0800" stop="20261201180900 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130232500 +0800" stop="20261130233200 +0800">
+	<programme channel="海南卫视" start="20261201180900 +0800" stop="20261201181500 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201181500 +0800" stop="20261201183000 +0800">
+		<title lang="zh">风华正茂</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201183000 +0800" stop="20261201190000 +0800">
+		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201190000 +0800" stop="20261201193000 +0800">
+		<title lang="zh">转播中央台新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201193000 +0800" stop="20261201195500 +0800">
+		<title lang="zh">潮起海之南</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201195500 +0800" stop="20261201200000 +0800">
 		<title lang="zh">点赞海南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261130233200 +0800" stop="20261130235900 +0800">
-		<title lang="zh">纪录中国</title>
+	<programme channel="海南卫视" start="20261201200000 +0800" stop="20261201203400 +0800">
+		<title lang="zh">视界</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201203400 +0800" stop="20261201211500 +0800">
+		<title lang="zh">金椰剧场:烟火人家(33)</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201211500 +0800" stop="20261201222800 +0800">
+		<title lang="zh">金椰剧场:烟火人家(34)</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201222800 +0800" stop="20261201231500 +0800">
+		<title lang="zh">剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201231500 +0800" stop="20261201232200 +0800">
+		<title lang="zh">风华正茂</title>
+	</programme>
+	<programme channel="海南卫视" start="20261201232200 +0800" stop="20261201235900 +0800">
+		<title lang="zh">卫视高尔夫</title>
 	</programme>
 	<channel id="翡翠台">
 		<display-name lang="zh">翡翠台</display-name>
 	</channel>
-	<programme channel="翡翠台" start="20261130000000 +0800" stop="20261130011000 +0800">
+	<programme channel="翡翠台" start="20261201000000 +0800" stop="20261201013500 +0800">
 		<title lang="zh">东张西望[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130011000 +0800" stop="20261130014000 +0800">
-		<title lang="zh">Mayanne小喇叭[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130014000 +0800" stop="20261130021000 +0800">
-		<title lang="zh">Mayanne小喇叭[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130021000 +0800" stop="20261130025500 +0800">
-		<title lang="zh">麻雀斗室三决一[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130025500 +0800" stop="20261130034000 +0800">
-		<title lang="zh">麻雀斗室三决一[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130034000 +0800" stop="20261130041000 +0800">
-		<title lang="zh">绝世港佬[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130041000 +0800" stop="20261130044000 +0800">
-		<title lang="zh">绝世港佬[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130044000 +0800" stop="20261130050000 +0800">
-		<title lang="zh">Gi味俱全[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130050000 +0800" stop="20261130053000 +0800">
-		<title lang="zh">十筑台湾[粤/普]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130053000 +0800" stop="20261130060000 +0800">
-		<title lang="zh">十筑台湾[粤/普]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130060000 +0800" stop="20261130074000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130074000 +0800" stop="20261130081000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130081000 +0800" stop="20261130084000 +0800">
-		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130084000 +0800" stop="20261130085500 +0800">
-		<title lang="zh">香港早晨[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130085500 +0800" stop="20261130090000 +0800">
-		<title lang="zh">方德证券独家呈现:交易先机[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130090000 +0800" stop="20261130100000 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130100000 +0800" stop="20261130100500 +0800">
-		<title lang="zh">劲歌推介[粤][PG]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130100500 +0800" stop="20261130104000 +0800">
-		<title lang="zh">高朋满座#237[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130104000 +0800" stop="20261130114000 +0800">
-		<title lang="zh">说英雄谁是英雄#8[粤/普][PG]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130114000 +0800" stop="20261130121500 +0800">
-		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 潮流生活志之玩转澳门有段古[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130121500 +0800" stop="20261130130000 +0800">
-		<title lang="zh">阿妈教落食平D[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130130000 +0800" stop="20261130132000 +0800">
-		<title lang="zh">午间新闻[粤]</title>
-	</programme>
-	<programme channel="翡翠台" start="20261130132000 +0800" stop="20261130141000 +0800">
+	<programme channel="翡翠台" start="20261201013500 +0800" stop="20261201022000 +0800">
 		<title lang="zh">流行都市[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130141000 +0800" stop="20261130145000 +0800">
+	<programme channel="翡翠台" start="20261201022000 +0800" stop="20261201025000 +0800">
 		<title lang="zh">拍档厨房[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130145000 +0800" stop="20261130155000 +0800">
+	<programme channel="翡翠台" start="20261201025000 +0800" stop="20261201034500 +0800">
 		<title lang="zh">大帅哥#13[粤][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130155000 +0800" stop="20261130162000 +0800">
+	<programme channel="翡翠台" start="20261201034500 +0800" stop="20261201041000 +0800">
+		<title lang="zh">高朋满座#237[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201041000 +0800" stop="20261201050000 +0800">
+		<title lang="zh">说英雄谁是英雄#8[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201050000 +0800" stop="20261201060000 +0800">
+		<title lang="zh">是日播映完毕</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201060000 +0800" stop="20261201074000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201074000 +0800" stop="20261201074500 +0800">
+		<title lang="zh">环球新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201074500 +0800" stop="20261201081000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201081000 +0800" stop="20261201084000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201084000 +0800" stop="20261201085500 +0800">
+		<title lang="zh">香港早晨[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201085500 +0800" stop="20261201090000 +0800">
+		<title lang="zh">方德证券独家呈现:交易先机[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201090000 +0800" stop="20261201100000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201100000 +0800" stop="20261201100500 +0800">
+		<title lang="zh">劲歌推介[粤][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201100500 +0800" stop="20261201104000 +0800">
+		<title lang="zh">高朋满座#238[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201104000 +0800" stop="20261201114000 +0800">
+		<title lang="zh">说英雄谁是英雄#9[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201114000 +0800" stop="20261201121500 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 潮流生活志之时尚头条[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201121500 +0800" stop="20261201125500 +0800">
+		<title lang="zh">阿妈教落食平D[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201125500 +0800" stop="20261201130000 +0800">
+		<title lang="zh">才骏HASHTAG东亚银行AI投资机遇[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201130000 +0800" stop="20261201132000 +0800">
+		<title lang="zh">午间新闻[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201132000 +0800" stop="20261201141000 +0800">
+		<title lang="zh">流行都市[粤] 及 AIA Vitality 健康程式特约：健康一分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201141000 +0800" stop="20261201144000 +0800">
+		<title lang="zh">拍档厨房[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201144000 +0800" stop="20261201145000 +0800">
+		<title lang="zh">才骏HASHTAG东亚银行AI投资机遇[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201145000 +0800" stop="20261201155000 +0800">
+		<title lang="zh">大帅哥#14[粤][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261201155000 +0800" stop="20261201162000 +0800">
 		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 方德证券独家呈现:交易先机[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130162000 +0800" stop="20261130165000 +0800">
+	<programme channel="翡翠台" start="20261201162000 +0800" stop="20261201165000 +0800">
 		<title lang="zh">樱桃小丸子[粤/日]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130165000 +0800" stop="20261130172000 +0800">
+	<programme channel="翡翠台" start="20261201165000 +0800" stop="20261201172000 +0800">
 		<title lang="zh">Hands Up[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130172000 +0800" stop="20261130175000 +0800">
-		<title lang="zh">多啦A梦[粤]</title>
+	<programme channel="翡翠台" start="20261201172000 +0800" stop="20261201175000 +0800">
+		<title lang="zh">蓝色管弦乐[粤/日]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130175000 +0800" stop="20261130180000 +0800">
+	<programme channel="翡翠台" start="20261201175000 +0800" stop="20261201180000 +0800">
 		<title lang="zh">财经新闻[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130180000 +0800" stop="20261130182500 +0800">
-		<title lang="zh">利嘉阁地产45 周年真盘源特约：今日有楼睇[粤] 及 潮流生活志之玩转澳门有段古[粤]</title>
+	<programme channel="翡翠台" start="20261201180000 +0800" stop="20261201182500 +0800">
+		<title lang="zh">马百良六宝灵芝呈献:最强生命线[粤] 及 潮流生活志之时尚头条[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130182500 +0800" stop="20261130183000 +0800">
+	<programme channel="翡翠台" start="20261201182500 +0800" stop="20261201183000 +0800">
 		<title lang="zh">新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130183000 +0800" stop="20261130191500 +0800">
+	<programme channel="翡翠台" start="20261201183000 +0800" stop="20261201191500 +0800">
 		<title lang="zh">六点半新闻报道[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130191500 +0800" stop="20261130192000 +0800">
+	<programme channel="翡翠台" start="20261201191500 +0800" stop="20261201192000 +0800">
 		<title lang="zh">世界观[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130192000 +0800" stop="20261130192500 +0800">
+	<programme channel="翡翠台" start="20261201192000 +0800" stop="20261201192500 +0800">
 		<title lang="zh">农本方参苓白术散呈献:天气报告[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130192500 +0800" stop="20261130193000 +0800">
-		<title lang="zh">有理说得清[粤]</title>
+	<programme channel="翡翠台" start="20261201192500 +0800" stop="20261201193000 +0800">
+		<title lang="zh">宏利保险呈献：湾区零距离[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130193000 +0800" stop="20261130200000 +0800">
+	<programme channel="翡翠台" start="20261201193000 +0800" stop="20261201200000 +0800">
 		<title lang="zh">富途证券特约:富途讲美股[粤] 及 东张西望[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130200000 +0800" stop="20261130203000 +0800">
-		<title lang="zh">黄道益活络油呈献：爱．回家之三代同糖#79[粤]</title>
+	<programme channel="翡翠台" start="20261201200000 +0800" stop="20261201203000 +0800">
+		<title lang="zh">黄道益活络油呈献：爱．回家之三代同糖#80[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130203000 +0800" stop="20261130213000 +0800">
-		<title lang="zh">保诚保险呈献：玫瑰战争#15[粤][PG] 及 才骏HASHTAG东亚银行AI投资机遇[粤]</title>
+	<programme channel="翡翠台" start="20261201203000 +0800" stop="20261201213000 +0800">
+		<title lang="zh">保诚保险呈献：玫瑰战争#16[粤][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130213000 +0800" stop="20261130220000 +0800">
+	<programme channel="翡翠台" start="20261201213000 +0800" stop="20261201220000 +0800">
 		<title lang="zh">丰隆旅游保险呈献：跟风旅行团[粤] 及 AIA Vitality 健康程式特约：健康一分钟[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130220000 +0800" stop="20261130230000 +0800">
-		<title lang="zh">天喜堂天喜丸120 周年呈献：逐玉#36[粤/普][PG]</title>
+	<programme channel="翡翠台" start="20261201220000 +0800" stop="20261201230000 +0800">
+		<title lang="zh">天喜堂天喜丸120 周年呈献：逐玉#37[粤/普][PG]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130230000 +0800" stop="20261130231500 +0800">
+	<programme channel="翡翠台" start="20261201230000 +0800" stop="20261201231500 +0800">
 		<title lang="zh">娱乐头条[粤] 及 环球新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130231500 +0800" stop="20261130234500 +0800">
+	<programme channel="翡翠台" start="20261201231500 +0800" stop="20261201234500 +0800">
 		<title lang="zh">晚间新闻[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130234500 +0800" stop="20261130235000 +0800">
+	<programme channel="翡翠台" start="20261201234500 +0800" stop="20261201235000 +0800">
 		<title lang="zh">新闻档案[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130235000 +0800" stop="20261130235500 +0800">
-		<title lang="zh">农本方参苓白术散呈献:天气报告[粤] 及 潮流生活志之玩转澳门有段古[粤]</title>
+	<programme channel="翡翠台" start="20261201235000 +0800" stop="20261201235500 +0800">
+		<title lang="zh">农本方参苓白术散呈献:天气报告[粤] 及 潮流生活志之时尚头条[粤]</title>
 	</programme>
-	<programme channel="翡翠台" start="20261130235500 +0800" stop="20261130235900 +0800">
-		<title lang="zh">德国GLOBALab 强力护肝素呈献：难兄难弟#1[粤]</title>
+	<programme channel="翡翠台" start="20261201235500 +0800" stop="20261201235900 +0800">
+		<title lang="zh">德国GLOBALab 强力护肝素呈献：难兄难弟#2[粤]</title>
 	</programme>
 	<channel id="魅力足球">
 		<display-name lang="zh">魅力足球</display-name>
 	</channel>
-	<programme channel="魅力足球" start="20261130011500 +0800" stop="20261130024000 +0800">
-		<title lang="zh">德甲联赛第29轮:科隆-不来梅</title>
-	</programme>
-	<programme channel="魅力足球" start="20261130024000 +0800" stop="20261130040500 +0800">
-		<title lang="zh">德甲第30轮:勒沃库森-奥格斯堡</title>
-	</programme>
-	<programme channel="魅力足球" start="20261130040500 +0800" stop="20261130053000 +0800">
+	<programme channel="魅力足球" start="20261201011500 +0800" stop="20261201024000 +0800">
 		<title lang="zh">德甲第30轮:拜仁慕尼黑-斯图加特</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130053000 +0800" stop="20261130065500 +0800">
+	<programme channel="魅力足球" start="20261201024000 +0800" stop="20261201040500 +0800">
 		<title lang="zh">德甲联赛第31轮:汉堡-霍芬海姆</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130065500 +0800" stop="20261130082000 +0800">
+	<programme channel="魅力足球" start="20261201040500 +0800" stop="20261201053000 +0800">
 		<title lang="zh">德甲联赛第31轮:多特蒙德-弗赖堡</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130082000 +0800" stop="20261130094500 +0800">
+	<programme channel="魅力足球" start="20261201053000 +0800" stop="20261201065500 +0800">
 		<title lang="zh">德甲第32轮:拜仁慕尼黑-海登海姆</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130094500 +0800" stop="20261130111000 +0800">
-		<title lang="zh">国际足联U17世界杯:摩洛哥-中国</title>
+	<programme channel="魅力足球" start="20261201065500 +0800" stop="20261201082000 +0800">
+		<title lang="zh">德甲:门兴格拉德巴赫-多特蒙德</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130111000 +0800" stop="20261130123500 +0800">
-		<title lang="zh">英超联赛第12轮:曼联-布伦特福德</title>
+	<programme channel="魅力足球" start="20261201082000 +0800" stop="20261201094500 +0800">
+		<title lang="zh">德甲第33轮:多特蒙德-法兰克福</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130123500 +0800" stop="20261130130500 +0800">
-		<title lang="zh">2026/2027英超联赛第10轮集锦</title>
+	<programme channel="魅力足球" start="20261201094500 +0800" stop="20261201111000 +0800">
+		<title lang="zh">英超联赛第12轮:桑德兰-托特纳姆</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130130500 +0800" stop="20261130143000 +0800">
-		<title lang="zh">2026南美解放者杯决赛</title>
+	<programme channel="魅力足球" start="20261201111000 +0800" stop="20261201123500 +0800">
+		<title lang="zh">法甲第12轮:巴黎圣日耳曼-洛里昂</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130143000 +0800" stop="20261130155500 +0800">
-		<title lang="zh">2026年亚运会男足铜牌赛</title>
+	<programme channel="魅力足球" start="20261201123500 +0800" stop="20261201130500 +0800">
+		<title lang="zh">2026/2027英超联赛第1轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130155500 +0800" stop="20261130172000 +0800">
-		<title lang="zh">意甲联赛第7轮:尤文图斯-拉齐奥</title>
+	<programme channel="魅力足球" start="20261201130500 +0800" stop="20261201143000 +0800">
+		<title lang="zh">法甲联赛第12轮:欧塞尔-马赛</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130172000 +0800" stop="20261130184500 +0800">
+	<programme channel="魅力足球" start="20261201143000 +0800" stop="20261201155500 +0800">
 		<title lang="zh">意甲第8轮:国际米兰-佛罗伦萨</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130184500 +0800" stop="20261130191000 +0800">
-		<title lang="zh">2026/2027英超联赛第10轮集锦</title>
+	<programme channel="魅力足球" start="20261201155500 +0800" stop="20261201172000 +0800">
+		<title lang="zh">意甲联赛第9轮:罗马-卡利亚里</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130191000 +0800" stop="20261130194000 +0800">
-		<title lang="zh">2026/2027英超联赛第11轮集锦</title>
+	<programme channel="魅力足球" start="20261201172000 +0800" stop="20261201184500 +0800">
+		<title lang="zh">意甲联赛第9轮:米兰-博洛尼亚</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130194000 +0800" stop="20261130210000 +0800">
-		<title lang="zh">英超联赛第12轮:曼联-布伦特福德</title>
+	<programme channel="魅力足球" start="20261201184500 +0800" stop="20261201191000 +0800">
+		<title lang="zh">2026/2027英超联赛第1轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130210000 +0800" stop="20261130222500 +0800">
-		<title lang="zh">意甲第12轮:亚特兰大-国际米兰</title>
+	<programme channel="魅力足球" start="20261201191000 +0800" stop="20261201194000 +0800">
+		<title lang="zh">2026/2027英超联赛第2轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130222500 +0800" stop="20261130235000 +0800">
-		<title lang="zh">德甲联赛:多特蒙德-埃尔沃斯贝格</title>
+	<programme channel="魅力足球" start="20261201194000 +0800" stop="20261201210000 +0800">
+		<title lang="zh">法甲第12轮:巴黎圣日耳曼-洛里昂</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130235000 +0800" stop="20261130123500 +0800">
-		<title lang="zh">德甲联赛第9轮:科隆-勒沃库森</title>
+	<programme channel="魅力足球" start="20261201210000 +0800" stop="20261201222500 +0800">
+		<title lang="zh">英超联赛第12轮:桑德兰-托特纳姆</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130123500 +0800" stop="20261130130500 +0800">
-		<title lang="zh">2026/2027英超联赛第10轮集锦</title>
-	</programme>
-	<programme channel="魅力足球" start="20261130130500 +0800" stop="20261130143000 +0800">
+	<programme channel="魅力足球" start="20261201222500 +0800" stop="20261201235000 +0800">
 		<title lang="zh">2026南美解放者杯决赛</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130143000 +0800" stop="20261130155500 +0800">
+	<programme channel="魅力足球" start="20261201235000 +0800" stop="20261201123500 +0800">
 		<title lang="zh">2026年亚运会男足铜牌赛</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130155500 +0800" stop="20261130172000 +0800">
-		<title lang="zh">意甲联赛第7轮:尤文图斯-拉齐奥</title>
+	<programme channel="魅力足球" start="20261201123500 +0800" stop="20261201130500 +0800">
+		<title lang="zh">2026/2027英超联赛第1轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130172000 +0800" stop="20261130184500 +0800">
+	<programme channel="魅力足球" start="20261201130500 +0800" stop="20261201143000 +0800">
+		<title lang="zh">法甲联赛第12轮:欧塞尔-马赛</title>
+	</programme>
+	<programme channel="魅力足球" start="20261201143000 +0800" stop="20261201155500 +0800">
 		<title lang="zh">意甲第8轮:国际米兰-佛罗伦萨</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130184500 +0800" stop="20261130191000 +0800">
-		<title lang="zh">2026/2027英超联赛第10轮集锦</title>
+	<programme channel="魅力足球" start="20261201155500 +0800" stop="20261201172000 +0800">
+		<title lang="zh">意甲联赛第9轮:罗马-卡利亚里</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130191000 +0800" stop="20261130194000 +0800">
-		<title lang="zh">2026/2027英超联赛第11轮集锦</title>
+	<programme channel="魅力足球" start="20261201172000 +0800" stop="20261201184500 +0800">
+		<title lang="zh">意甲联赛第9轮:米兰-博洛尼亚</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130194000 +0800" stop="20261130210000 +0800">
-		<title lang="zh">英超联赛第12轮:曼联-布伦特福德</title>
+	<programme channel="魅力足球" start="20261201184500 +0800" stop="20261201191000 +0800">
+		<title lang="zh">2026/2027英超联赛第1轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130210000 +0800" stop="20261130222500 +0800">
-		<title lang="zh">意甲第12轮:亚特兰大-国际米兰</title>
+	<programme channel="魅力足球" start="20261201191000 +0800" stop="20261201194000 +0800">
+		<title lang="zh">2026/2027英超联赛第2轮集锦</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130222500 +0800" stop="20261130235000 +0800">
-		<title lang="zh">德甲联赛:多特蒙德-埃尔沃斯贝格</title>
+	<programme channel="魅力足球" start="20261201194000 +0800" stop="20261201210000 +0800">
+		<title lang="zh">法甲第12轮:巴黎圣日耳曼-洛里昂</title>
 	</programme>
-	<programme channel="魅力足球" start="20261130235000 +0800" stop="20261130235900 +0800">
-		<title lang="zh">德甲联赛第9轮:科隆-勒沃库森</title>
+	<programme channel="魅力足球" start="20261201210000 +0800" stop="20261201222500 +0800">
+		<title lang="zh">英超联赛第12轮:桑德兰-托特纳姆</title>
+	</programme>
+	<programme channel="魅力足球" start="20261201222500 +0800" stop="20261201235000 +0800">
+		<title lang="zh">2026南美解放者杯决赛</title>
+	</programme>
+	<programme channel="魅力足球" start="20261201235000 +0800" stop="20261201235900 +0800">
+		<title lang="zh">2026年亚运会男足铜牌赛</title>
+	</programme>
+	<channel id="风云足球">
+		<display-name lang="zh">风云足球</display-name>
+	</channel>
+	<programme channel="风云足球" start="20261201011000 +0800" stop="20261201011500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201011500 +0800" stop="20261201023500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第30轮(拜仁慕尼黑-斯图加特)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201023500 +0800" stop="20261201024000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201024000 +0800" stop="20261201040000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第31轮(汉堡-霍芬海姆)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201040000 +0800" stop="20261201040500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201040500 +0800" stop="20261201052500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第31轮(多特蒙德-弗赖堡)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201052500 +0800" stop="20261201053000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201053000 +0800" stop="20261201065000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第32轮(拜仁慕尼黑-海登海姆)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201065000 +0800" stop="20261201065500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201065500 +0800" stop="20261201081500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第32轮(门兴格拉德巴赫-多特蒙德)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201081500 +0800" stop="20261201082000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201082000 +0800" stop="20261201094000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第33轮(多特蒙德-法兰克福)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201094000 +0800" stop="20261201094500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201094500 +0800" stop="20261201110500 +0800">
+		<title lang="zh">2026国际足联U17世界杯-小组赛第3轮(中国队-斐济队)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201110500 +0800" stop="20261201111000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201111000 +0800" stop="20261201123000 +0800">
+		<title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 巴黎圣日耳曼-洛里昂(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201123000 +0800" stop="20261201123500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201123500 +0800" stop="20261201130000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第1轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201130000 +0800" stop="20261201130500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201130500 +0800" stop="20261201142500 +0800">
+		<title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 欧塞尔-马赛(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201142500 +0800" stop="20261201143000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201143000 +0800" stop="20261201155000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第8轮(国际米兰-佛罗伦萨)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201155000 +0800" stop="20261201155500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201155500 +0800" stop="20261201171500 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第9轮(罗马-卡利亚里)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201171500 +0800" stop="20261201172000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201172000 +0800" stop="20261201184000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第9轮(米兰-博洛尼亚)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201184000 +0800" stop="20261201184500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201184500 +0800" stop="20261201191000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第1轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201191000 +0800" stop="20261201193500 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第2轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201193500 +0800" stop="20261201194000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201194000 +0800" stop="20261201210000 +0800">
+		<title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 巴黎圣日耳曼-洛里昂(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201210000 +0800" stop="20261201222000 +0800">
+		<title lang="zh">2026国际足联U17世界杯-小组赛第3轮(中国队-斐济队)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261201222000 +0800" stop="20261201222500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201222500 +0800" stop="20261201234500 +0800">
+		<title lang="zh">国际足球赛场-2026南美解放者杯决赛 帕尔梅拉斯-拉普拉塔大学生</title>
+	</programme>
+	<programme channel="风云足球" start="20261201234500 +0800" stop="20261201235000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261201235000 +0800" stop="20261202011000 +0800">
+		<title lang="zh">实况录像(奥林匹克)-2026年亚运会 男足铜牌赛(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202011000 +0800" stop="20261202011500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202011500 +0800" stop="20261202023500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第31轮(多特蒙德-弗赖堡)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202023500 +0800" stop="20261202024000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202024000 +0800" stop="20261202040000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第32轮(拜仁慕尼黑-海登海姆)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202040000 +0800" stop="20261202040500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202040500 +0800" stop="20261202052500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第32轮(门兴格拉德巴赫-多特蒙德)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202052500 +0800" stop="20261202053000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202053000 +0800" stop="20261202065000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第33轮(多特蒙德-法兰克福)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202065000 +0800" stop="20261202065500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202065500 +0800" stop="20261202081500 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第33轮(沃尔夫斯堡-拜仁慕尼黑)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202081500 +0800" stop="20261202082000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202082000 +0800" stop="20261202094000 +0800">
+		<title lang="zh">2025/2026德国足球甲级联赛-第34轮(拜仁慕尼黑-科隆)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202094000 +0800" stop="20261202094500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202094500 +0800" stop="20261202110500 +0800">
+		<title lang="zh">2026国际足联U17世界杯-小组赛第2轮(摩洛哥队-中国队)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202110500 +0800" stop="20261202111000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202111000 +0800" stop="20261202123000 +0800">
+		<title lang="zh">2026国际足联U17世界杯-小组赛第3轮(中国队-斐济队)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202123000 +0800" stop="20261202123500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202123500 +0800" stop="20261202130000 +0800">
+		<title lang="zh">2026/2027法国足球甲级联赛-第12轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202130000 +0800" stop="20261202130500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202130500 +0800" stop="20261202142500 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第9轮(罗马-卡利亚里)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202142500 +0800" stop="20261202143000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202143000 +0800" stop="20261202155000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第9轮(米兰-博洛尼亚)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202155000 +0800" stop="20261202155500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202155500 +0800" stop="20261202171500 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第10轮(米兰-国际米兰)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202171500 +0800" stop="20261202172000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202172000 +0800" stop="20261202184000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第11轮(热那亚-米兰)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202184000 +0800" stop="20261202184500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202184500 +0800" stop="20261202191000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第2轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202191000 +0800" stop="20261202193500 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第3轮集锦(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202193500 +0800" stop="20261202194000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202194000 +0800" stop="20261202210000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第13轮(都灵-拉齐奥)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202210000 +0800" stop="20261202222000 +0800">
+		<title lang="zh">国际足球赛场-26-27赛季法甲联赛第12轮 欧塞尔-马赛(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202222000 +0800" stop="20261202222500 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202222500 +0800" stop="20261202234500 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第7轮(尤文图斯-拉齐奥)(4K)</title>
+	</programme>
+	<programme channel="风云足球" start="20261202234500 +0800" stop="20261202235000 +0800">
+		<title lang="zh">风云足球频道包装-2026-7</title>
+	</programme>
+	<programme channel="风云足球" start="20261202235000 +0800" stop="20261203011000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第8轮(国际米兰-佛罗伦萨)(4K)</title>
 	</programme>
 </tv>
