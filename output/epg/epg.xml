@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261208214307 +0800">
+<tv date="20261209061735 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -11325,86 +11325,47 @@
 	<channel id="海南卫视">
 		<display-name lang="zh">海南卫视</display-name>
 	</channel>
-	<programme channel="海南卫视" start="20261209001500 +0800" stop="20261209014400 +0800">
-		<title lang="zh">午夜剧场:武松</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209014400 +0800" stop="20261209023000 +0800">
-		<title lang="zh">午夜剧场:武松</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209023000 +0800" stop="20261209025700 +0800">
-		<title lang="zh">动画片剧场</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209025700 +0800" stop="20261209032200 +0800">
-		<title lang="zh">潮起海之南</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209032200 +0800" stop="20261209041700 +0800">
+	<programme channel="海南卫视" start="20261209000000 +0800" stop="20261209001500 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209041700 +0800" stop="20261209044400 +0800">
-		<title lang="zh">视界</title>
+	<programme channel="海南卫视" start="20261209001500 +0800" stop="20261209010000 +0800">
+		<title lang="zh">凌晨剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209044400 +0800" stop="20261209052700 +0800">
-		<title lang="zh">午夜剧场:武松</title>
+	<programme channel="海南卫视" start="20261209010000 +0800" stop="20261209030000 +0800">
+		<title lang="zh">设备检修</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209052700 +0800" stop="20261209062700 +0800">
-		<title lang="zh">火山口123</title>
+	<programme channel="海南卫视" start="20261209030000 +0800" stop="20261209035000 +0800">
+		<title lang="zh">设备检修</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209062700 +0800" stop="20261209070000 +0800">
-		<title lang="zh">潮起海之南</title>
+	<programme channel="海南卫视" start="20261209035000 +0800" stop="20261209042000 +0800">
+		<title lang="zh">设备检修</title>
+	</programme>
+	<programme channel="海南卫视" start="20261209042000 +0800" stop="20261209045600 +0800">
+		<title lang="zh">设备检修</title>
+	</programme>
+	<programme channel="海南卫视" start="20261209045600 +0800" stop="20261209062500 +0800">
+		<title lang="zh">设备检修</title>
+	</programme>
+	<programme channel="海南卫视" start="20261209062500 +0800" stop="20261209070000 +0800">
+		<title lang="zh">设备检修</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209070000 +0800" stop="20261209070100 +0800">
-		<title lang="zh">中华人民共和国国歌</title>
+		<title lang="zh">国歌</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209070100 +0800" stop="20261209073300 +0800">
 		<title lang="zh">海南新闻联播</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209073300 +0800" stop="20261209081100 +0800">
-		<title lang="zh">阳光剧场:武松(45)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209081100 +0800" stop="20261209084900 +0800">
-		<title lang="zh">阳光剧场:武松(46)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209084900 +0800" stop="20261209093700 +0800">
-		<title lang="zh">阳光剧场:武松(47)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209093700 +0800" stop="20261209102500 +0800">
-		<title lang="zh">阳光剧场:武松(48)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209102500 +0800" stop="20261209111300 +0800">
-		<title lang="zh">阳光剧场:武松(49)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209111300 +0800" stop="20261209120200 +0800">
-		<title lang="zh">阳光剧场:武松(50)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209120200 +0800" stop="20261209130000 +0800">
-		<title lang="zh">阳光剧场:武松(51)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209130000 +0800" stop="20261209134800 +0800">
-		<title lang="zh">阳光剧场:武松(52)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209134800 +0800" stop="20261209143600 +0800">
-		<title lang="zh">阳光剧场:武松(53)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209143600 +0800" stop="20261209152400 +0800">
-		<title lang="zh">阳光剧场:武松(54)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209152400 +0800" stop="20261209161200 +0800">
-		<title lang="zh">阳光剧场:武松(55)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209161200 +0800" stop="20261209170000 +0800">
-		<title lang="zh">阳光剧场:武松(56)</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209170000 +0800" stop="20261209175800 +0800">
-		<title lang="zh">阳光剧场:武松(57)</title>
+	<programme channel="海南卫视" start="20261209073300 +0800" stop="20261209175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209175800 +0800" stop="20261209182200 +0800">
-		<title lang="zh">海底小纵队</title>
+		<title lang="zh">动漫剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209182200 +0800" stop="20261209183000 +0800">
 		<title lang="zh">天气预报</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209183000 +0800" stop="20261209190000 +0800">
-		<title lang="zh">海南新闻联播</title>
+		<title lang="zh">海南新闻联播（直播）</title>
 	</programme>
 	<programme channel="海南卫视" start="20261209190000 +0800" stop="20261209193000 +0800">
 		<title lang="zh">新闻联播</title>
@@ -11412,25 +11373,19 @@
 	<programme channel="海南卫视" start="20261209193000 +0800" stop="20261209195500 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209195500 +0800" stop="20261209200000 +0800">
-		<title lang="zh">点赞海南</title>
+	<programme channel="海南卫视" start="20261209195500 +0800" stop="20261209202300 +0800">
+		<title lang="zh">视界</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209200000 +0800" stop="20261209203400 +0800">
-		<title lang="zh">行者</title>
+	<programme channel="海南卫视" start="20261209202300 +0800" stop="20261209215000 +0800">
+		<title lang="zh">金椰剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209203400 +0800" stop="20261209211500 +0800">
-		<title lang="zh">金椰剧场:烟火人家</title>
+	<programme channel="海南卫视" start="20261209215000 +0800" stop="20261209222000 +0800">
+		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209211500 +0800" stop="20261209222800 +0800">
-		<title lang="zh">金椰剧场:烟火人家</title>
+	<programme channel="海南卫视" start="20261209222000 +0800" stop="20261209232000 +0800">
+		<title lang="zh">星光剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261209222800 +0800" stop="20261209231500 +0800">
-		<title lang="zh">剧场</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209231500 +0800" stop="20261209232800 +0800">
-		<title lang="zh">风华正茂</title>
-	</programme>
-	<programme channel="海南卫视" start="20261209232800 +0800" stop="20261209235900 +0800">
+	<programme channel="海南卫视" start="20261209232000 +0800" stop="20261209235900 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
 	<channel id="翡翠台">
@@ -11456,6 +11411,120 @@
 	</programme>
 	<programme channel="翡翠台" start="20261209050500 +0800" stop="20261209060000 +0800">
 		<title lang="zh">美女厨房[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209060000 +0800" stop="20261209074000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209074000 +0800" stop="20261209074500 +0800">
+		<title lang="zh">环球新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209074500 +0800" stop="20261209081000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209081000 +0800" stop="20261209084000 +0800">
+		<title lang="zh">香港早晨[粤] 及 交通消息[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209084000 +0800" stop="20261209085500 +0800">
+		<title lang="zh">香港早晨[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209085500 +0800" stop="20261209090000 +0800">
+		<title lang="zh">方德证券独家呈现:交易先机[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209090000 +0800" stop="20261209100000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209100000 +0800" stop="20261209100500 +0800">
+		<title lang="zh">劲歌推介[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209100500 +0800" stop="20261209104000 +0800">
+		<title lang="zh">依家有喜#5[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209104000 +0800" stop="20261209114000 +0800">
+		<title lang="zh">说英雄谁是英雄#15[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209114000 +0800" stop="20261209121500 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 潮流生活志之健康速递两分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209121500 +0800" stop="20261209125500 +0800">
+		<title lang="zh">暖DD‧食平D[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209125500 +0800" stop="20261209130000 +0800">
+		<title lang="zh">香港中文大学呈献:中大湾区20载[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209130000 +0800" stop="20261209132000 +0800">
+		<title lang="zh">午间新闻[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209132000 +0800" stop="20261209141000 +0800">
+		<title lang="zh">流行都市[粤] 及 AIA Vitality 健康程式特约：健康一分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209141000 +0800" stop="20261209145000 +0800">
+		<title lang="zh">家常便饭争霸战[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209145000 +0800" stop="20261209155000 +0800">
+		<title lang="zh">大帅哥#20[粤][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209155000 +0800" stop="20261209162000 +0800">
+		<title lang="zh">方德证券独家呈现:交易现场[粤] 及 方德证券独家呈现:交易先机[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209162000 +0800" stop="20261209165000 +0800">
+		<title lang="zh">樱桃小丸子[粤/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209165000 +0800" stop="20261209172000 +0800">
+		<title lang="zh">Hands Up[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209172000 +0800" stop="20261209175000 +0800">
+		<title lang="zh">蓝色管弦乐[粤/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209175000 +0800" stop="20261209180000 +0800">
+		<title lang="zh">财经新闻[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209180000 +0800" stop="20261209182500 +0800">
+		<title lang="zh">利嘉阁地产45 周年真盘源特约：今日有楼睇[粤] 及 潮流生活志之健康速递两分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209182500 +0800" stop="20261209183000 +0800">
+		<title lang="zh">新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209183000 +0800" stop="20261209191500 +0800">
+		<title lang="zh">六点半新闻报道[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209191500 +0800" stop="20261209192000 +0800">
+		<title lang="zh">世界观[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209192000 +0800" stop="20261209192500 +0800">
+		<title lang="zh">农本方参苓白术散呈献:天气报告[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209192500 +0800" stop="20261209193000 +0800">
+		<title lang="zh">有理说得清[粤] 及 香港中文大学呈献:中大湾区20载[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209193000 +0800" stop="20261209200000 +0800">
+		<title lang="zh">东张西望[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209200000 +0800" stop="20261209203000 +0800">
+		<title lang="zh">黄道益活络油呈献：爱．回家之三代同糖#86[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209203000 +0800" stop="20261209213000 +0800">
+		<title lang="zh">保诚保险呈献：玫瑰战争#22[粤][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209213000 +0800" stop="20261209220000 +0800">
+		<title lang="zh">CreFIT 现金贷呈献：夫妻肺片 第2季[粤] 及 AIA Vitality 健康程式特约：健康一分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209220000 +0800" stop="20261209230000 +0800">
+		<title lang="zh">兰香如故#3[粤/普][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209230000 +0800" stop="20261209231500 +0800">
+		<title lang="zh">娱乐头条[粤] 及 环球新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209231500 +0800" stop="20261209234500 +0800">
+		<title lang="zh">晚间新闻[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209234500 +0800" stop="20261209235000 +0800">
+		<title lang="zh">新闻档案[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209235000 +0800" stop="20261209235500 +0800">
+		<title lang="zh">农本方参苓白术散呈献:天气报告[粤] 及 潮流生活志之健康速递两分钟[粤]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261209235500 +0800" stop="20261209235900 +0800">
+		<title lang="zh">德国GLOBALab 强力护肝素呈献：难兄难弟#8[粤]</title>
 	</programme>
 	<channel id="魅力足球">
 		<display-name lang="zh">魅力足球</display-name>
